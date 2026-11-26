@@ -43,14 +43,7 @@ public class Kickable : MonoBehaviour
             _gameController.Kicked(gameObject);
         }
         
-            if (_gameController != null)
-            {
-                _gameController.Kicked(gameObject);
-            }
-            else
-            {
-                Debug.LogWarning("GameController not found by " + gameObject.name);
-            }
+            
     }
 
     // ------------------------------------------------------------------------
