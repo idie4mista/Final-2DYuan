@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.U2D;
 using UnityEngine.UI;
 
 public class ChecklistItemUI : MonoBehaviour
@@ -16,12 +17,26 @@ public class ChecklistItemUI : MonoBehaviour
 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
 
+        _requiredItem = itemObject;
+        if (_requiredItem != null && _itemImage != null)
+        {
+            SpriteRenderer spriteRenderer = _requiredItem.GetComponent<SpriteRenderer>();
+            if (spriteRenderer != null)
+            {
+                _itemImage.sprite = spriteRenderer.sprite;
+            }
+
+        }
+
     }
 
     // ------------------------------------------------------------------------
     public void FoundItem ()
     {
-        // Change our checkbox sprite to the filled checkbox version.
+        if (_checkImage != null && _filledCheckSprite != null)
+        {
+            _checkImage.sprite = _filledCheckSprite;
+        }
     }
 
 }
