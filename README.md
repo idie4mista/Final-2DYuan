@@ -1,4 +1,4 @@
-# GDIM 31 Final: 2D
+<img width="1428" height="883" alt="image" src="https://github.com/user-attachments/assets/719d34ad-a0d8-47bd-9216-29728bd663ec" /># GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
 I encountered several technical errors when it came to building this milestone.
@@ -22,7 +22,10 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+
+Partner: Thomas Fang (3d project)
+Overall, You did a good job! Pretty much all of the criteria were met, except that the fact that there were no NPCs. I'm confused if this was intentional or not. But the houses worked well as an obstacle that ejected items. There were some bugs I noticed when playtesting. First, the walking animation does not play when the player walks backwards (S/Down Arrow). Also, I found a bug where I managed to clip the sphere underneath the terrain, and it was subsequently lost. I got a screenshot where I lost the ball when it clipped underneath the ground. <img width="1428" height="883" alt="image" src="https://github.com/user-attachments/assets/7fd9bb5c-8b10-49ef-a120-1834783c3e4e" />
+As for the sphere thing, I don't know how it happened, i tried to replicate it, but it's inconsistent
 
 #### Report 2
 TODO.
