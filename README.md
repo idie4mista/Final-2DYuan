@@ -1,4 +1,4 @@
-<img width="1428" height="883" alt="image" src="https://github.com/user-attachments/assets/719d34ad-a0d8-47bd-9216-29728bd663ec" /># GDIM 31 Final: 2D
+
 ## Devlogs
 ### Milestone 1
 I encountered several technical errors when it came to building this milestone.
