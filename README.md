@@ -28,7 +28,9 @@ Overall, You did a good job! Pretty much all of the criteria were met, except th
 As for the sphere thing, I don't know how it happened, i tried to replicate it, but it's inconsistent
 
 #### Report 2
-TODO.
+
+Partner: "Muphone" (2d Project) 
+Hello! I just finished my playtest and I'd like to give my two cents on it. Firstly, you got everything on the criteria, but there are some bugs and oversights i noticed when playing. Firstly, the player does not have the ability to jump when they're standing on a kickable object. Secondly, this is more of a nitpick, but the level design is a little clutterly. Also, the borders at the top right and left have a hole in them, making it look weird. 
 
 ### Milestone 2
 #### Report 1
