@@ -34,7 +34,7 @@ Hello! I just finished my playtest and I'd like to give my two cents on it. Firs
 
 ### Milestone 2
 #### Report 1
-TODO.
+Hello, the game seems good! you hit all the points in the rubric, though i think I do know how to get the "can't jump" bug. It's when the player is standing on a kickable object, probably because it doesn't count as the ground in your code. just a little addition in the code should resolve it!
 
 #### Report 2
 TODO.
