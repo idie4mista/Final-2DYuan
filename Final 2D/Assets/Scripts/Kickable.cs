@@ -13,7 +13,7 @@ public class Kickable : MonoBehaviour
     [SerializeField] private GameObject _explosionVfxPrefab;
     // Add a member variable to represent this item's rarity.
     public string item { get; set; }
-    public Rarity rarity { get; set; } = Rarity.Common;
+    [SerializeField] public Rarity rarity = Rarity.Common;
 
     private bool _wasKicked;
     private GameController _gameController;
@@ -59,5 +59,8 @@ public class Kickable : MonoBehaviour
     private void Explode()
     {
         Destroy(gameObject);
+        GameObject explosion = Instantiate(_explosionVfxPrefab);
+        explosion.transform.position = transform.position;
+        explosion.gameObject.SetActive(true);
     }
 }

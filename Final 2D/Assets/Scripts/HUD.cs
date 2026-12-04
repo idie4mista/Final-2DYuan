@@ -10,6 +10,12 @@ public class HUD : MonoBehaviour
     [SerializeField] public float timeLeft;
     public bool timerOver;
     public TextMeshProUGUI timertext;
+    public TextMeshProUGUI CommonText;
+    public TextMeshProUGUI UncommonText;
+    public TextMeshProUGUI RareText;
+    // NOT verity list
+
+    // public VERITY veritylst;
 
 
     private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
@@ -75,7 +81,18 @@ public class HUD : MonoBehaviour
     // ------------------------------------------------------------------------
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
     {
-        // Update all of the text.
+        if (CommonText != null)
+        {
+            CommonText.text = "Common: " + commonPoints;
+        }
+        if (UncommonText != null)
+        {
+            CommonText.text = "Uncommon: " + uncommonPoints;
+        }
+        if (RareText != null)
+        {
+            CommonText.text = "Rare: " + rarePoints;
+        }
     }
 
     // ------------------------------------------------------------------------

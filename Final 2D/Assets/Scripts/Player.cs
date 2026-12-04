@@ -18,8 +18,10 @@ public class Player : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private float attackcooldown;
 
+    [SerializeField] private bool falling;
+
     private bool _facingLeft;
-    private bool _isGrounded = true;
+    [SerializeField] private bool _isGrounded = true;
     private Collider collider;
     private float rotationX;
     private float rotationY;
@@ -32,10 +34,18 @@ public class Player : MonoBehaviour
     // Set animation parameters 
     private void Update()
     {
+            if (rigidbody.linearVelocity.y < 0.0f)
+            {
+                falling = true;
+            }
+            else
+            {
+                falling = false;
+            }
             //Detect A & D input for left and right movement
         rigidbody.linearVelocity = new Vector2(Input.GetAxis("Horizontal") * _speed, rigidbody.linearVelocity.y);
-        //Detect Spacebar for Jump
-        if (Input.GetKey(KeyCode.W) && _isGrounded)
+       
+        if (Input.GetKey(KeyCode.W) && _isGrounded && falling == false)
         {
             _isGrounded = false;
             rigidbody.linearVelocity = new Vector2(rigidbody.linearVelocity.x, _jump);
@@ -56,10 +66,13 @@ public class Player : MonoBehaviour
             spriteRenderer.flipX = false;
             _facingLeft = false;
         }
+        
 
       
         animator.SetBool("Walk", rigidbody.linearVelocity.x != 0.0f);
         animator.SetBool("Jump", rigidbody.linearVelocity.y >= 0.15f);
+
+
     }
     // ------------------------------------------------------------------------
     private void Kick()
@@ -86,9 +99,10 @@ public class Player : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         string tag = collision.gameObject.tag;
-        if (tag.Equals("Ground") || tag.Equals("Platform"))
+        if (tag.Equals("Ground") || tag.Equals("Platform") || tag.Equals("Lobster") || tag.Equals("Chicken") || tag.Equals("Kickable"))
         {
             _isGrounded = true;
         }
+        
     }
 }

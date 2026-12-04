@@ -6,13 +6,18 @@ public class GameOverUI : MonoBehaviour
     [SerializeField] private GameController _gameController;
     // Add member variables to store references to the Text Components for the
     //      various points texts.
+    [SerializeField] private TextMeshProUGUI totalpointsText;
 
     private string _itemString = "Final score: ";
 
     // ------------------------------------------------------------------------
-    public void Activate(int commonPoints, int uncommonPoints, int rarePoints, int finalPoints)
+    public void Activate(int finalPoints)
     {
         gameObject.SetActive(true);
+        if (totalpointsText != null)
+        {
+            totalpointsText.text = "Total Points: " + finalPoints;
+        }
 
         // Update the points text with the final scores.
     }
