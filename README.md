@@ -17,7 +17,7 @@ I also added a Vertical Layout Group componenet, something I found out from the 
 I tuned it until I found a value that worked, and stuck with it. 
 
 ### Milestone 2
-TODO.
+A technical problem I encountered was that whenever the player kicked an item, the item would get instantly destroyed, without it being launched first. This was because the OnCollision enter method would instantly become true because it was still colliding with the ground. So, in order to solve this, I added a very short "buffer" time that restricted the destroy method from being ran until this very tiny buffertime ran out, then it would be able to destroy itself. After some testing, I found a sweetspot of about time.deltatime-0.02 that would let the item be launched, and destroyed the next time it hit a surface. This short amount of time even allowed me to destroy items that were basically touching a wall. 
 
 ## Playtesting Reports
 ### Milestone 1
