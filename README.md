@@ -24,21 +24,25 @@ A technical problem I encountered was that whenever the player kicked an item, t
 #### Report 1
 
 Partner: Thomas Fang (3d project)
+
 Overall, You did a good job! Pretty much all of the criteria were met, except that the fact that there were no NPCs. I'm confused if this was intentional or not. But the houses worked well as an obstacle that ejected items. There were some bugs I noticed when playtesting. First, the walking animation does not play when the player walks backwards (S/Down Arrow). Also, I found a bug where I managed to clip the sphere underneath the terrain, and it was subsequently lost. I got a screenshot where I lost the ball when it clipped underneath the ground. <img width="1428" height="883" alt="image" src="https://github.com/user-attachments/assets/7fd9bb5c-8b10-49ef-a120-1834783c3e4e" />
 As for the sphere thing, I don't know how it happened, i tried to replicate it, but it's inconsistent
 
 #### Report 2
 
 Partner: "Muphone" (2d Project) 
+
 Hello! I just finished my playtest and I'd like to give my two cents on it. Firstly, you got everything on the criteria, but there are some bugs and oversights i noticed when playing. Firstly, the player does not have the ability to jump when they're standing on a kickable object. Secondly, this is more of a nitpick, but the level design is a little clutterly. Also, the borders at the top right and left have a hole in them, making it look weird. 
 
 ### Milestone 2
 #### Report 1
 Peer: Samuel Jia
+
 Hello, the game seems good! you hit all the points in the rubric, though i think I do know how to get the "can't jump" bug. It's when the player is standing on a kickable object, probably because it doesn't count as the ground in your code. just a little addition in the code should resolve it!
 
 #### Report 2
 Peer: Ani M.
+
 Hello, your build looks pretty good! there are a few parts you might want to bring your attention towards:
 
 1. There is no Explosion SFX when items are ejected! That's a part of the rubric, so that's probably what you want to work on first!
