@@ -50,6 +50,7 @@ Hello, your build looks pretty good! there are a few parts you might want to bri
 3. more of a nitpick, but the background music is really loud!
 
 Other than those, you pretty much got every other part of the rubric, overall, you did a great job! 
+There MIGHT be the explosion sfx but the music is too loud to hear anything else
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
