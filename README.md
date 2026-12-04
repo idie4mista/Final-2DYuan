@@ -34,10 +34,18 @@ Hello! I just finished my playtest and I'd like to give my two cents on it. Firs
 
 ### Milestone 2
 #### Report 1
+Peer: Samuel Jia
 Hello, the game seems good! you hit all the points in the rubric, though i think I do know how to get the "can't jump" bug. It's when the player is standing on a kickable object, probably because it doesn't count as the ground in your code. just a little addition in the code should resolve it!
 
 #### Report 2
-TODO.
+Peer: Ani M.
+Hello, your build looks pretty good! there are a few parts you might want to bring your attention towards:
+
+1. There is no Explosion SFX when items are ejected! That's a part of the rubric, so that's probably what you want to work on first!
+2. It might just be a skill issue, but you can get the ball off of the platform border and it will fall into the void, without the ability to get it back
+3. more of a nitpick, but the background music is really loud!
+
+Other than those, you pretty much got every other part of the rubric, overall, you did a great job! 
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
