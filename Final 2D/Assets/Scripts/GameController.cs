@@ -123,7 +123,7 @@ public class GameController : MonoBehaviour
 
 
             }
-            _hud.KickedItem(kickedObject);
+            
 
         }
         _hud.UpdatePointsText(_commonPoints, _uncommonPoints, _rarePoints);
